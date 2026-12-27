@@ -14,7 +14,7 @@
 
 **Programming Languages**
 
-![Languages](https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css)
+![Languages](https://skillicons.dev/icons?i=python,c,java,js,html,css)
 
 **AI / Machine Learning / Data Science**
 
