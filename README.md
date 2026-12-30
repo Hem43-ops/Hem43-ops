@@ -47,7 +47,7 @@
 
 - Worked with the organising team for a career-focused event co-organised by Code for Change.
 - Participated in team coordination and event execution
-- .
+- Acted as a Main lead to lead 14 sub teams including(Technical,logistic,sound & engineering, security, orgainising,hospitality etc)
 ### 🤝 Connect With Me
 
 <p align="left">
